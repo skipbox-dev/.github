@@ -18,7 +18,7 @@ Install the Skipbox GitHub App on a GitHub organization or a personal account, c
 
 | Plan | Price a month | CPU · memory · disk | Largest `runs-on` label |
 | --- | --- | --- | --- |
-| S | $39 | 4 vCPU · 8 GB · 80 GB | `skipbox` |
+| S | $39 | 4 vCPU · 16 GB · 80 GB | `skipbox` |
 | M | $79 | 8 vCPU · 16 GB · 160 GB | `skipbox-8x16` |
 | L | $149 | 16 vCPU · 32 GB · 320 GB | `skipbox-16x32` |
 
