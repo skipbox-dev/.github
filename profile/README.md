@@ -23,8 +23,8 @@ Install the Skipbox GitHub App on a GitHub organization or a personal account, c
 | L | $149 | 16 vCPU · 32 GB · 320 GB | `skipbox-16x32` |
 
 - Unlimited minutes on every plan. Hold any number of plans in any mix, and their concurrent jobs add up.
-- Free trial: 7 days or 3,000 job-minutes, whichever comes first. No card.
-- Faster than GitHub on your own jobs within 30 days of your first payment, or your money back ([Terms §7](https://skipbox.dev/legal/terms#section-7)).
+- Jobs at once, in 4 vCPU jobs: S 1, M 2, L 4. A job that doesn't fit waits in your account's queue, at no charge.
+- Free trial: plan S for 7 days, one job at a time, with no minute cap. A card starts it; unless you cancel before it ends, it goes on at $39 a month ([Free trial](https://docs.skipbox.dev/trial)).
 
 ## What a job gets
 
@@ -32,7 +32,11 @@ Install the Skipbox GitHub App on a GitHub organization or a personal account, c
 - **Wiped after every job:** the runner's credentials, the work directory, the runner user's processes and every container, and credential files such as `~/.npmrc`.
 - **A fresh VM, deleted after the job,** for pull requests from forks, or for every job if you turn on "Clean every job".
 - Ubuntu 24.04 on x64 with Docker, Node 22 and Python 3.12. Up to 6 hours per job.
-- Linux x64 jobs in private repositories. macOS, Windows, Arm and public-repository jobs stay where they run today.
+- Linux x64 jobs in public and private repositories. macOS, Windows and Arm jobs stay where they run today.
+
+## Track record
+
+From November 12 to November 29, 2026 Skipbox ran 14,207 jobs for accounts other than Fluxenic's, and in 99.7% of them no Skipbox machine failed during the job. Skipbox re-runs a job whose machine stopped mid-job, where GitHub allows it. How jobs are kept apart: [VM isolation](https://docs.skipbox.dev/isolation). What the apps can and can't do: [GitHub App permissions](https://docs.skipbox.dev/permissions).
 
 ## Why teams move
 
