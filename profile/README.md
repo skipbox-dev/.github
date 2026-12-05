@@ -36,7 +36,7 @@ Install the Skipbox GitHub App on a GitHub organization or a personal account, c
 
 ## Track record
 
-From November 12 to November 29, 2026 Skipbox ran 14,207 jobs for accounts other than Fluxenic's, and in 99.7% of them no Skipbox machine failed during the job. How jobs are kept apart: [VM isolation](https://docs.skipbox.dev/isolation). What the apps can and can't do: [GitHub App permissions](https://docs.skipbox.dev/permissions).
+From November 12 to December 5, 2026 Skipbox ran 24,417 jobs for accounts other than Fluxenic's, and in 99.7% of them no Skipbox machine failed during the job. The security model on one page, with how to report a vulnerability: [Security overview](https://docs.skipbox.dev/security). How jobs are kept apart: [VM isolation](https://docs.skipbox.dev/isolation). What the apps can and can't do: [GitHub App permissions](https://docs.skipbox.dev/permissions).
 
 ## Why teams move
 
