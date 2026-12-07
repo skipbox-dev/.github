@@ -1,8 +1,8 @@
-# Skipbox
+# [Skipbox](https://skipbox.dev/)
 
 **Your own warm GitHub Actions runner at a flat monthly price.** Minutes are unlimited, there are no usage charges, and Docker layers and package caches stay on your machine between jobs.
 
-[skipbox.dev](https://skipbox.dev/?ref=gh-org-profile) · [Pricing](https://skipbox.dev/pricing) · [Docs](https://docs.skipbox.dev/quickstart) · [Cost calculator](https://skipbox.dev/tools/github-actions-cost)
+[Skipbox](https://skipbox.dev/) · [Pricing](https://skipbox.dev/pricing) · [Docs](https://docs.skipbox.dev/quickstart) · [Cost calculator](https://skipbox.dev/tools/github-actions-cost)
 
 ## Move a job in one line
 
