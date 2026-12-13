@@ -24,7 +24,9 @@ Install the Skipbox GitHub App on a GitHub organization or a personal account, c
 
 - Unlimited minutes on every plan. Hold any number of plans in any mix, and their concurrent jobs add up.
 - Jobs at once, in 4 vCPU jobs: S 1, M 2, L 4. A job that doesn't fit waits in your account's queue, at no charge.
-- Free trial: plan S for 7 days, one job at a time, with no minute cap. A card starts it; unless you cancel before it ends, it goes on at $39 a month ([Free trial](https://docs.skipbox.dev/trial)).
+- Free trial: plan S for 7 days, one job at a time, with no minute cap. A card starts it; unless you cancel before it ends, it goes on at $39 a month ([Free trial](https://docs.skipbox.dev/trial)). Adding plans during the trial ends it immediately and charges for S and the added plans that day.
+
+For eight independent six-minute jobs on `runs-on: skipbox`, plan L runs four at once. Two batches take 12 minutes of test time, plus startup and queue time. [Estimate the time and monthly price for your matrix](https://skipbox.dev/guides/skipbox-pricing-matrix-jobs?ref=github-profile#calculator) and share the result with your team.
 
 ## What a job gets
 
