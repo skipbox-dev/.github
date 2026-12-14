@@ -1,8 +1,8 @@
-# [Skipbox](https://skipbox.dev/)
+# [Skipbox](https://skipbox.dev/?ref=github-profile)
 
 **Your own warm GitHub Actions runner at a flat monthly price.** Minutes are unlimited, there are no usage charges, and Docker layers and package caches stay on your machine between jobs.
 
-[Skipbox](https://skipbox.dev/) · [Pricing](https://skipbox.dev/pricing) · [Docs](https://docs.skipbox.dev/quickstart) · [Cost calculator](https://skipbox.dev/tools/github-actions-cost)
+[Skipbox](https://skipbox.dev/?ref=github-profile) · [Pricing](https://skipbox.dev/pricing?ref=github-profile) · [Docs](https://docs.skipbox.dev/quickstart) · [Cost calculator](https://skipbox.dev/tools/github-actions-cost?ref=github-profile)
 
 ## Find your most expensive GitHub Actions workflow
 
@@ -39,7 +39,7 @@ Install the Skipbox GitHub App on a GitHub organization or a personal account, c
 
 For eight independent six-minute jobs on `runs-on: skipbox`, plan L runs four at once. Two batches take 12 minutes of test time, plus startup and queue time. [Estimate the time and monthly price for your matrix](https://skipbox.dev/guides/skipbox-pricing-matrix-jobs?ref=github-profile#calculator) and share the result with your team.
 
-Four concurrent 8 vCPU jobs with 16 GB each fit two L plans ($298/month) or four M plans ($316/month). Use `runs-on: skipbox-8x16`. [Move a single test from Depot or Blacksmith](https://skipbox.dev/guides/migrate-from-depot-and-blacksmith?ref=gh-profile-switch) and compare the same commit before switching more jobs.
+[Four concurrent 8 vCPU jobs](https://skipbox.dev/guides/skipbox-pricing-matrix-jobs?ref=github-profile&cpu=8&jobs=4&duration=10&target=10&parallel=4#calculator) with 16 GB each fit two L plans ($298/month) or four M plans ($316/month). Use `runs-on: skipbox-8x16`. [Move a single test from Depot or Blacksmith](https://skipbox.dev/guides/migrate-from-depot-and-blacksmith?ref=gh-profile-switch) and compare the same commit before switching more jobs.
 
 ## What a job gets
 
