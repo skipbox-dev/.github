@@ -1,0 +1,19 @@
+name: Preview a cost report
+on:
+  workflow_dispatch:
+permissions:
+  actions: read
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Show a four-job example
+        uses: skipbox-dev/gh-cost@v1
+        with:
+          demo: 'true'
+      - name: Check this public repository
+        uses: skipbox-dev/gh-cost@v1
+        with:
+          days: '7'
+          max-runs: '10'

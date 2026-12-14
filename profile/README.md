@@ -68,6 +68,14 @@ For private repositories, GitHub charges for standard hosted runner usage beyond
 
 [skipbox-dev/skills](https://github.com/skipbox-dev/skills) teaches Claude Code, Codex and other agents to move a repository's jobs to Skipbox. Every page on skipbox.dev and docs.skipbox.dev is also served as Markdown: see [llms.txt](https://skipbox.dev/llms.txt).
 
+## Show your team where CI runs
+
+If you run your tests on Skipbox, copy this optional badge into your README. It identifies your runner provider. GitHub’s own workflow badge shows the build result.
+
+```markdown
+[![CI on Skipbox](https://img.shields.io/badge/CI-Skipbox-2147D5)](https://skipbox.dev/?ref=gh-readme-badge)
+```
+
 ## Contact
 
 hello@skipbox.dev · [Support](https://skipbox.dev/support) · Skipbox is run by [Fluxenic Inc.](https://skipbox.dev/company), Tokyo.
