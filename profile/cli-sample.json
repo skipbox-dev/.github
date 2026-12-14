@@ -1,0 +1,87 @@
+{
+  "repository": "cli/cli",
+  "visibility": "public",
+  "days": 7,
+  "partial": true,
+  "runs_scanned": 30,
+  "runs_found": 1107,
+  "jobs": 47,
+  "minutes": 65,
+  "cancelled_minutes": 0,
+  "priced_minutes": 47,
+  "ignored_jobs": 70,
+  "peak_jobs": 5,
+  "priced_jobs": 38,
+  "excluded_jobs": 9,
+  "priced_peak_jobs": 4,
+  "included_minutes": 0,
+  "github_usd": 0,
+  "skipbox": null,
+  "over_six_hours": false,
+  "workflows": [
+    {
+      "name": "Issue Triage (skills-driven)",
+      "jobs": 12,
+      "minutes": 20,
+      "cancelled_minutes": 0,
+      "priced_minutes": 14
+    },
+    {
+      "name": "Issue Triaging",
+      "jobs": 14,
+      "minutes": 14,
+      "cancelled_minutes": 0,
+      "priced_minutes": 14
+    },
+    {
+      "name": "Triage Scheduled Tasks",
+      "jobs": 9,
+      "minutes": 9,
+      "cancelled_minutes": 0,
+      "priced_minutes": 9
+    },
+    {
+      "name": "Dependabot PR Triage Scheduler",
+      "jobs": 7,
+      "minutes": 7,
+      "cancelled_minutes": 0,
+      "priced_minutes": 7
+    },
+    {
+      "name": "Fixing issue #14371",
+      "jobs": 1,
+      "minutes": 4,
+      "cancelled_minutes": 0,
+      "priced_minutes": 0
+    },
+    {
+      "name": "Fixing issue #14374",
+      "jobs": 1,
+      "minutes": 4,
+      "cancelled_minutes": 0,
+      "priced_minutes": 0
+    },
+    {
+      "name": "Fixing issue #14389",
+      "jobs": 1,
+      "minutes": 4,
+      "cancelled_minutes": 0,
+      "priced_minutes": 0
+    },
+    {
+      "name": "Bump Go",
+      "jobs": 1,
+      "minutes": 2,
+      "cancelled_minutes": 0,
+      "priced_minutes": 2
+    },
+    {
+      "name": "PR Triaging",
+      "jobs": 1,
+      "minutes": 1,
+      "cancelled_minutes": 0,
+      "priced_minutes": 1
+    }
+  ],
+  "demo": false
+}

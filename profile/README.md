@@ -4,6 +4,17 @@
 
 [Skipbox](https://skipbox.dev/) · [Pricing](https://skipbox.dev/pricing) · [Docs](https://docs.skipbox.dev/quickstart) · [Cost calculator](https://skipbox.dev/tools/github-actions-cost)
 
+## Find your most expensive GitHub Actions workflow
+
+[Run a local cost audit](https://github.com/skipbox-dev/gh-cost) with GitHub CLI and Python 3.9+. The demo runs offline. Omit `--demo` in your checkout to inspect your repository with your GitHub login. No Skipbox account required.
+
+```sh
+gh extension install skipbox-dev/gh-cost
+gh cost --demo --included-minutes 3000
+```
+
+[See a public sample and a private cost example](https://github.com/skipbox-dev/.github/blob/main/profile/runner-minutes.md) · [Add a weekly GitHub job summary](https://github.com/skipbox-dev/gh-cost/blob/main/ACTION.md) · [Audit CI with Claude Code or Codex](https://github.com/skipbox-dev/skills/tree/main/skills/github-actions-cost-audit)
+
 ## Move a job in one line
 
 ```yaml
@@ -28,10 +39,12 @@ Install the Skipbox GitHub App on a GitHub organization or a personal account, c
 
 For eight independent six-minute jobs on `runs-on: skipbox`, plan L runs four at once. Two batches take 12 minutes of test time, plus startup and queue time. [Estimate the time and monthly price for your matrix](https://skipbox.dev/guides/skipbox-pricing-matrix-jobs?ref=github-profile#calculator) and share the result with your team.
 
+Four concurrent 8 vCPU jobs with 16 GB each fit two L plans ($298/month) or four M plans ($316/month). Use `runs-on: skipbox-8x16`. [Move a single test from Depot or Blacksmith](https://skipbox.dev/guides/migrate-from-depot-and-blacksmith?ref=gh-profile-switch) and compare the same commit before switching more jobs.
+
 ## What a job gets
 
-- **Kept between jobs:** Docker images, layers and build cache; npm, pip, Go, Gradle and Cargo caches; the tool cache that `setup-*` actions fill.
-- **Wiped after every job:** the runner's credentials, the work directory, the runner user's processes and every container, and credential files such as `~/.npmrc`.
+- **Kept between jobs:** The checkout and build output, Docker images, layers and build cache, npm, pip, Go, Gradle and Cargo caches; the tool cache that `setup-*` actions fill.
+- **Wiped after every job:** runner and Git credentials, the runner user's processes, containers, and credential files such as `~/.npmrc`.
 - **A fresh VM, deleted after the job,** for pull requests from forks, or for every job if you turn on "Clean every job".
 - Ubuntu 24.04 on x64 with Docker, Node 22 and Python 3.12. Up to 6 hours per job.
 - Linux x64 jobs in public and private repositories. macOS, Windows and Arm jobs stay where they run today.
@@ -42,7 +55,7 @@ From November 12 to December 13, 2026 Skipbox ran 37,530 jobs for accounts other
 
 ## Why teams move
 
-GitHub bills hosted runners for every minute a job runs. Self-hosted runner minutes are free on GitHub, and Skipbox is a self-hosted runner you don't have to operate: you pay one flat price, not the minutes.
+For private repositories, GitHub charges for standard hosted runner usage beyond your included allowance. With Skipbox, choose how many jobs can run at once and pay a fixed monthly price for those runners.
 
 - [Flat-price GitHub Actions runners](https://skipbox.dev/guides/flat-price-github-actions-runners)
 - [GitHub Actions cost calculator: work out your bill](https://skipbox.dev/guides/github-actions-cost-calculator)
